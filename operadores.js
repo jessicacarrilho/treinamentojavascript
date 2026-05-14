@@ -10,7 +10,3 @@ let divisao = numero1 / numero2
 console.log("Divisão: " + divisao)
 
 
-
-
-
-
